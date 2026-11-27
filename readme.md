@@ -1,6 +1,7 @@
 # OneScene-Bench
 
 OneScene-Bench is a benchmark for evaluating whether vision-language models (VLMs) can integrate multiple views of the same physical scene into a coherent scene-level representation.
+([Paper](https://arxiv.org/abs/2610.38926))
 
 The benchmark contains five main tasks:
 
